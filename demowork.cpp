@@ -4,13 +4,6 @@ using namespace std;
 
 void pval(ll val){cout<<val<<endl;}
 
-void parr(vector<ll> &arr){
-    cout<<"[ ";
-    for(auto it:arr){
-        cout<<it<<" , ";
-    }
-    cout<<"]"<<endl;
-}
 
 vector<ll> primes;
 void prime(ll n){
