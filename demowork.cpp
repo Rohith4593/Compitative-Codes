@@ -2,9 +2,6 @@
 using namespace std;
 #define ll long long
 
-void pval(ll val){cout<<val<<endl;}
-
-
 vector<ll> primes;
 void prime(ll n){
     primes.resize(n+1,1);
