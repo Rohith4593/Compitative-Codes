@@ -27,33 +27,8 @@ void prime(ll n){
 
 /* 
     // for rough use
-    
-
-
-    
     __builtin_popcountll(n) -> set bit counts
     rohith venkatachalam selvi harshan
-    https://atcoder.jp/contests/practice/tasks/practice_1
-    
-    https://codeforces.com/problemset/problem/1934/C
-    past contest problem - d 
-    
-    past contest codechef - c
-    cp31 -2
-
-    
-    AB -1
-    c -2
-    d
-
-    acb 
-    d -2
-
-    acdb
-    e
-
-
-
     
 */
 
