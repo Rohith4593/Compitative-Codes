@@ -4,6 +4,22 @@ using namespace std;
 
 void pval(ll val){cout<<val<<endl;}
 
+ll mod = 1e9 + 7;
+
+ll binpow(ll a, ll b) {
+    ll res = 1;
+    while (b) {
+        if (b & 1) res = res * a % mod;
+        a = a * a % mod;
+        b >>= 1;
+    }
+    return res;
+}
+
+ll mod_div(ll a, ll b) {
+    return a * binpow(b, mod - 2) % mod;
+}
+
 void parr(vector<ll> &arr){
     cout<<"[ ";
     for(auto it:arr){
@@ -29,11 +45,11 @@ void prime(ll n){
     // for rough use
     __builtin_popcountll(n) -> set bit counts
     rohith venkatachalam selvi harshan
-    
+   
 */
 
-void check(vector<ll> &arr){
-
+void check(vector<ll> &arr,int i,int j){
+    
 }
 
 void solve(){
@@ -42,6 +58,8 @@ void solve(){
 
     vector<ll> arr(n);
     for(auto &it:arr) cin>>it;
+    
+   
 }
 
 int main(){
